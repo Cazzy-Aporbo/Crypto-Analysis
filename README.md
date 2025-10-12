@@ -1,5 +1,5 @@
-# Advanced Cryptocurrency Market Analysis 
-## Comprehensive Data Science & Machine Learning Portfolio Project
+# An Advanced Cryptocurrency Market Analysis 
+### A Data Science & Machine Learning Portfolio Project
 
 <div align="center">
 
